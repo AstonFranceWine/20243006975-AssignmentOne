@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Landscape layout: the banner keeps the upper part of the screen and the
+     four tiles are laid out in a single row instead of a two by two grid. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3">
+
+        <ImageView
+            android:id="@+id/image_banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/cd_banner"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_main_banner" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/banner_scrim" />
+
+        <TextView
+            android:id="@+id/text_banner_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:padding="@dimen/banner_title_padding"
+            android:text="@string/banner_title"
+            android:textColor="@color/white"
+            android:textSize="40sp" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:background="@color/white"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/tile_margin"
+            android:layout_weight="1"
+            android:addStatesFromChildren="true"
+            android:background="@drawable/btn_topic_selector"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/button_facilities"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:contentDescription="@string/label_facilities"
+                android:padding="@dimen/tile_icon_padding"
+                android:scaleType="fitCenter"
+                android:src="@drawable/img_btn_facilities" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="@dimen/tile_label_padding"
+                android:text="@string/label_facilities"
+                android:textColor="@color/white"
+                android:textSize="@dimen/tile_label_text_size" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/tile_margin"
+            android:layout_weight="1"
+            android:addStatesFromChildren="true"
+            android:background="@drawable/btn_topic_selector"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/button_events"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:contentDescription="@string/label_events"
+                android:padding="@dimen/tile_icon_padding"
+                android:scaleType="fitCenter"
+                android:src="@drawable/img_btn_events" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="@dimen/tile_label_padding"
+                android:text="@string/label_events"
+                android:textColor="@color/white"
+                android:textSize="@dimen/tile_label_text_size" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/tile_margin"
+            android:layout_weight="1"
+            android:addStatesFromChildren="true"
+            android:background="@drawable/btn_topic_selector"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/button_clubs"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:contentDescription="@string/label_clubs"
+                android:padding="@dimen/tile_icon_padding"
+                android:scaleType="fitCenter"
+                android:src="@drawable/img_btn_clubs" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="@dimen/tile_label_padding"
+                android:text="@string/label_clubs"
+                android:textColor="@color/white"
+                android:textSize="@dimen/tile_label_text_size" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/tile_margin"
+            android:layout_weight="1"
+            android:addStatesFromChildren="true"
+            android:background="@drawable/btn_topic_selector"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/button_support"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:contentDescription="@string/label_support"
+                android:padding="@dimen/tile_icon_padding"
+                android:scaleType="fitCenter"
+                android:src="@drawable/img_btn_support" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="@dimen/tile_label_padding"
+                android:text="@string/label_support"
+                android:textColor="@color/white"
+                android:textSize="@dimen/tile_label_text_size" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
