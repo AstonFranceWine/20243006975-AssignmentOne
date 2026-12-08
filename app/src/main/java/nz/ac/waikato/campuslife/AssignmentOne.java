@@ -1,5 +1,6 @@
 package nz.ac.waikato.campuslife;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
@@ -41,7 +42,8 @@ public class AssignmentOne extends AppCompatActivity {
     }
 
     /**
-     * Handles a click on any of the four topic tiles.
+     * Handles a click on any of the four topic tiles: confirms the click with a
+     * Toast and opens the detail screen for the matching topic.
      *
      * @param view the tile that was clicked
      */
@@ -52,5 +54,9 @@ public class AssignmentOne extends AppCompatActivity {
         Toast.makeText(this,
                 getString(R.string.toast_topic_clicked, getString(TOPIC_LABEL_IDS[index])),
                 Toast.LENGTH_SHORT).show();
+
+        Intent intent = new Intent(this, DetailActivity.class);
+        intent.putExtra(DetailActivity.EXTRA_TOPIC_INDEX, index);
+        startActivity(intent);
     }
 }
