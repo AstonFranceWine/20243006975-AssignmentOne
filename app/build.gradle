@@ -4,21 +4,14 @@ plugins {
 
 android {
     namespace 'nz.ac.waikato.campuslife'
-    compileSdk 34
+    compileSdk 37
 
     defaultConfig {
         applicationId "nz.ac.waikato.campuslife"
         minSdk 24
-        targetSdk 34
+        targetSdk 37
         versionCode 1
         versionName "1.0"
-    }
-
-    buildTypes {
-        release {
-            minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-        }
     }
 
     compileOptions {
