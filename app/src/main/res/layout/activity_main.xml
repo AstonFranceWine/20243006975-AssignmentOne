@@ -59,7 +59,7 @@
                 android:layout_margin="@dimen/tile_margin"
                 android:layout_weight="1"
                 android:addStatesFromChildren="true"
-                android:background="@color/green"
+                android:background="@drawable/btn_topic_selector"
                 android:orientation="vertical">
 
                 <ImageButton
@@ -89,7 +89,7 @@
                 android:layout_margin="@dimen/tile_margin"
                 android:layout_weight="1"
                 android:addStatesFromChildren="true"
-                android:background="@color/green"
+                android:background="@drawable/btn_topic_selector"
                 android:orientation="vertical">
 
                 <ImageButton
@@ -126,7 +126,7 @@
                 android:layout_margin="@dimen/tile_margin"
                 android:layout_weight="1"
                 android:addStatesFromChildren="true"
-                android:background="@color/green"
+                android:background="@drawable/btn_topic_selector"
                 android:orientation="vertical">
 
                 <ImageButton
@@ -156,7 +156,7 @@
                 android:layout_margin="@dimen/tile_margin"
                 android:layout_weight="1"
                 android:addStatesFromChildren="true"
-                android:background="@color/green"
+                android:background="@drawable/btn_topic_selector"
                 android:orientation="vertical">
 
                 <ImageButton

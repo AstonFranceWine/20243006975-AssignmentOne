@@ -2,6 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- CampusLife palette -->
     <color name="green">#1B5E20</color>
+    <color name="light_green">#66BB6A</color>
+
     <color name="banner_scrim">#59000000</color>
 </resources>
