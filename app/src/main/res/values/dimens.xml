@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing and type sizes are kept here so the layouts stay free of
+         hard coded values and scale with the screen. -->
+    <dimen name="tile_margin">2dp</dimen>
+    <dimen name="tile_icon_padding">8dp</dimen>
+    <dimen name="tile_label_padding">6dp</dimen>
+    <dimen name="tile_label_text_size">14sp</dimen>
+    <dimen name="banner_title_padding">8dp</dimen>
+</resources>
