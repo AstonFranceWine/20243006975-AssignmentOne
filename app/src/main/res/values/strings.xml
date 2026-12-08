@@ -9,6 +9,8 @@
     <string name="label_clubs">Clubs</string>
     <string name="label_support">Support</string>
 
+    <string name="toast_topic_clicked">%1$s clicked</string>
+
     <string name="cd_banner">University of Waikato campus building</string>
     <string name="cd_topic_icon">%1$s icon</string>
 </resources>
